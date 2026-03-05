@@ -1,38 +1,12 @@
-import { useCallback } from 'react';
-import { useNotes } from '../hooks/useNotes';
-import { NoteBoard } from '../components/NoteBoard';
-import { LoadingScreen } from '../components/LoadingScreen';
-import { ErrorScreen } from '../components/ErrorScreen';
-import { NOTE_COLORS } from '../models/note';
-import type { CreateNotePayload } from '../models/note';
-import { findFreePosition } from '../utils/findFreePosition';
-import theme from '../theme';
-import { NoteIcon, PlusIcon } from '../components/Icons';
+import { NoteBoard } from '../../components/NoteBoard';
+import { LoadingScreen } from '../../components/LoadingScreen';
+import { ErrorScreen } from '../../components/ErrorScreen';
+import { NoteIcon, PlusIcon } from '../../components/Icons';
+import theme from '../../theme';
+import { useBoardPage } from './hooks/useBoardPage';
 
 export function BoardPage() {
-  const { notes, isLoading, error, addNote, updateNote, removeNote, bringToFront } = useNotes();
-
-  // When called from the + button, find a free spot automatically.
-  // When called from a board click, use the clicked position directly.
-  const handleAddNote = useCallback(
-    async (x?: number, y?: number) => {
-      const color = NOTE_COLORS[Math.floor(Math.random() * NOTE_COLORS.length)];
-      const pos = (x !== undefined && y !== undefined)
-        ? { x, y }
-        : findFreePosition(notes);
-      const payload: CreateNotePayload = {
-        title: 'New Note',
-        content: '',
-        color,
-        x: pos.x,
-        y: pos.y,
-        width: 220,
-        height: 240,
-      };
-      await addNote(payload);
-    },
-    [addNote, notes]
-  );
+  const { notes, isLoading, error, handleAddNote, updateNote, removeNote, bringToFront } = useBoardPage();
 
   if (isLoading) return <LoadingScreen message="Loading notes..." />;
   if (error) return <ErrorScreen message={error} />;
@@ -50,7 +24,9 @@ export function BoardPage() {
           <span className="font-bold text-sm text-gray-800">Sticky Notes</span>
         </div>
         <div className="w-px h-4 bg-gray-200" />
-        <span className="text-xs text-gray-400 font-medium">{notes.length} note{notes.length !== 1 ? 's' : ''}</span>
+        <span className="text-xs text-gray-400 font-medium">
+          {notes.length} note{notes.length !== 1 ? 's' : ''}
+        </span>
         <button
           onClick={() => handleAddNote()}
           className="w-8 h-8 bg-primary hover:bg-primary-hover text-white rounded-full flex items-center justify-center transition-colors shadow-sm"
