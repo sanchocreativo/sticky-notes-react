@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "title": "Growth",
+    "content": "I've improved a lot lately and keep practicing on projects, but there's still a long way to go.",
+    "color": "#D9D0F8",
+    "x": 80,
+    "y": 80,
+    "width": 240,
+    "height": 260,
+    "zIndex": 1,
+    "createdAt": "2023-03-09T09:00:00.000Z"
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "title": "Grocery List",
+    "content": "- Sugar\n- Powdered milk\n- Coffee\n- Toilet paper",
+    "color": "#F5EABC",
+    "x": 360,
+    "y": 60,
+    "width": 220,
+    "height": 240,
+    "zIndex": 2,
+    "createdAt": "2023-03-04T10:30:00.000Z"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "title": "Workshop Ideas",
+    "content": "I could comfortably run a project with the techniques I know, but I want to expand my repertoire.",
+    "color": "#D9D0F8",
+    "x": 80,
+    "y": 380,
+    "width": 240,
+    "height": 220,
+    "zIndex": 3,
+    "createdAt": "2023-02-14T08:15:00.000Z"
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "title": "Speak clearly.",
+    "content": "Sometimes I talk a lot but fail to explain what I actually meant to say.",
+    "color": "#FCD6D5",
+    "x": 360,
+    "y": 340,
+    "width": 220,
+    "height": 200,
+    "zIndex": 4,
+    "createdAt": "2023-02-20T14:00:00.000Z"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-efab-345678901234",
+    "title": "UX Writing",
+    "content": "Another area I'm improving in, but I want to keep refining my craft to deliver better work.",
+    "color": "#DFFFDE",
+    "x": 620,
+    "y": 80,
+    "width": 240,
+    "height": 220,
+    "zIndex": 5,
+    "createdAt": "2023-03-09T07:45:00.000Z"
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+    "title": "Service Design",
+    "content": "I want to gain more confidence leading projects, structuring processes and tools that support the whole team.",
+    "color": "#F5EABC",
+    "x": 620,
+    "y": 340,
+    "width": 240,
+    "height": 220,
+    "zIndex": 6,
+    "createdAt": "2023-03-09T09:00:00.000Z"
+  }
+]
